@@ -31,7 +31,7 @@ const Counter = ({ value }: { value: string }) => {
 export const Stats = () => {
   const stats = [
     { label: "Years Experience", value: "Fresher" },
-    { label: "Projects Completed", value: "3" },
+    { label: "Projects Completed", value: "2" },
     { label: "Internship @ Karva Placer", value: "3 Months" }
   ];
 
