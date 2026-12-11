@@ -56,8 +56,8 @@ export const Contact = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/sasi-balan-81466b292",
-      href: "https://www.linkedin.com/in/sasi-balan-81466b292/",
+      value: "linkedin.com/in/sasibalan-p-81466b292",
+      href: "https://www.linkedin.com/in/sasibalan-p-81466b292/",
       color: "bg-[#ff5733]/80"
     }
   ];
