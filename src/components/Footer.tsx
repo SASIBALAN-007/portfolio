@@ -12,9 +12,9 @@ export const Footer = () => {
         
         <div className="flex items-center gap-10">
           {[
-            { icon: Github, href: "https://github.com" },
-            { icon: Linkedin, href: "https://linkedin.com" },
-            { icon: Mail, href: "mailto:hello@developer.com" }
+            { icon: Github, href: "https://github.com/SASIBALAN-007" },
+            { icon: Linkedin, href: "https://www.linkedin.com/in/sasibalan-p-81466b292/" },
+            { icon: Mail, href: "mailto:sasi89810@gmail.com" }
           ].map((social, i) => (
             <motion.a 
               key={i}

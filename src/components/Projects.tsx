@@ -13,7 +13,7 @@ export const Projects = () => {
     {
       title: "Idea Spark",
       description: "A startup investment platform connecting innovative entrepreneurs with potential investors, featuring pitch decks and real-time messaging.",
-      tags: ["React", "Next.js", "MongoDB"],
+      tags: ["React", "Node.js", "MongoDB"],
        image: "/ideaspark.png"   // ✅ add this
     }
   ];

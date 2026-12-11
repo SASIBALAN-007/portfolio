@@ -35,7 +35,7 @@ export const Navbar = ({ scrolled, isMenuOpen, setIsMenuOpen }: NavbarProps) => 
             href="#" 
             className="text-xl font-bold tracking-tight text-white"
           >
-            SASIBALAN.P
+            
           </motion.a>
 
           {/* Desktop Nav */}

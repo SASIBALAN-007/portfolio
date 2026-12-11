@@ -9,7 +9,7 @@ export const ProjectCard = ({ title, description, tags, image }: { title: string
     viewport={{ once: true, margin: "-100px" }}
     whileHover={{ y: -8 }}
     transition={{ duration: 0.4, ease: "easeOut" }}
-    className="group relative rounded-[2rem] overflow-hidden bg-gray-900/40 border border-gray-800/50 hover:border-[#ff5733]/30 transition-all duration-500 backdrop-blur-md"
+    className="group relative  overflow-hidden bg-gray-900/40 border border-gray-800/50 hover:border-[#ff5733]/30 transition-all duration-500 backdrop-blur-md"
   >
     <div className="aspect-[16/10] bg-gray-950 relative overflow-hidden">
       {/* Image Placeholder or Actual Image */}
